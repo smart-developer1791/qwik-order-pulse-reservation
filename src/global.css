@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&family=Space+Mono:wght@400;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --paper: #f4ead7;
+  --cream: #fff8eb;
+  --graphite: #1f231d;
+  --honey: #eab34a;
+  --moss: #4f6f52;
+  --clay: #b7654a;
+}
+
+@theme inline {
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  --color-paper: var(--paper);
+  --color-cream: var(--cream);
+  --color-graphite: var(--graphite);
+  --color-honey: var(--honey);
+  --color-moss: var(--moss);
+  --color-clay: var(--clay);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--graphite);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(
+      circle at 8% 10%,
+      rgba(234, 179, 74, 0.45),
+      transparent 22rem
+    ),
+    radial-gradient(
+      circle at 88% 88%,
+      rgba(79, 111, 82, 0.2),
+      transparent 24rem
+    ),
+    linear-gradient(90deg, rgba(31, 35, 29, 0.055) 1px, transparent 1px),
+    linear-gradient(rgba(31, 35, 29, 0.055) 1px, transparent 1px), var(--paper);
+  background-size:
+    auto,
+    auto,
+    58px 58px,
+    58px 58px,
+    auto;
+  font-family: "DM Sans", sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+.availability-strip {
+  box-shadow: 0 10px 0 rgba(31, 35, 29, 0.12);
+}
+
+.product-card::before {
+  content: "";
+  position: absolute;
+  inset: 1rem;
+  border: 1px solid rgba(31, 35, 29, 0.11);
+  border-radius: 1.8rem;
+  pointer-events: none;
+}
+
+.receipt-card {
+  position: relative;
+}
+
+.receipt-card::after {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: -0.45rem;
+  height: 0.45rem;
+  border: 1px solid var(--graphite);
+  border-top: 0;
+  border-radius: 0 0 1rem 1rem;
+  background: rgba(31, 35, 29, 0.08);
+}

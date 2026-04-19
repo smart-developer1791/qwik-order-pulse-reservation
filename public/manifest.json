@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest-combined.json",
+  "name": "Orderpulse",
+  "short_name": "Orderpulse",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4ead7",
+  "theme_color": "#eab34a",
+  "description": "Minimal Qwik pre-order reservation desk with optimistic receipts and static deployment."
+}
